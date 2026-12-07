@@ -1,3 +1,5 @@
+import { SavePropertyButton } from './SavePropertyButton'
+
 export type ListingCardProps = {
   listing: {
     id: string
@@ -27,6 +29,7 @@ export function ListingCard({ listing }: ListingCardProps) {
       </p>
       <p className="m-0 mt-2 text-sm text-[var(--sea-ink)]">Status: {listing.status}</p>
       <p className="m-0 text-sm text-[var(--sea-ink)]">{price}</p>
+      <SavePropertyButton propertyId={listing.id} initiallySaved={false} />
     </article>
   )
 }
