@@ -12,7 +12,7 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "lint": "node scripts/lint-ci.mjs",
-    "test": "node --test tests/listing-schema.test.ts"
+    "test": "node --import ./scripts/node-test-register.mjs --test tests/listing-schema.test.ts src/server/saved-properties.test.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.118.0",
