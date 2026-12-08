@@ -12,14 +12,14 @@ Compared:
 
 No new Vercel project was created. No new Supabase project was created.
 
-The Production list on that existing project was read on 2026-12-07. A name that was not on that list is missing. A Preview-only name was not counted as present.
+The Production list on that existing project was read on 2026-12-07. A name that was not on that list is missing. A Preview-only name was not counted as present. Later the same evening, `VITE_SUPABASE_ANON_KEY` was added for Production and the existing project was redeployed. The Production client bundle for that deployment includes the public anon credential and the project host, and it does not include the missing-name error. The value is not copied here.
 
 ## Name presence on the existing Production environment
 
 | Name | In .env.example | In docs/setup/supabase-env-checklist.md | In docs/env-var-checklist.md | On existing Vercel Production | Ship count |
 | --- | --- | --- | --- | --- | --- |
 | VITE_SUPABASE_URL | yes | yes | yes | present | present |
-| VITE_SUPABASE_ANON_KEY | yes | yes | yes | missing | missing |
+| VITE_SUPABASE_ANON_KEY | yes | yes | yes | present | present |
 | SUPABASE_URL | yes | no | yes | missing | missing |
 | SUPABASE_SERVICE_ROLE_KEY | yes | yes | yes | present | present |
 
