@@ -46,15 +46,15 @@ Rehearsal result (from `docs/saved-properties/demo-rehearsal.md` only): blocked,
 
 Source: `.github/workflows/pr-ci.yml`. Do not edit that file. Do not add a workflow.
 
-Job copied from that file: id `ci`, name `Quality checks`.
+Job name copied from that file: quality
 
-These existing checks must pass, using the step names in that file:
+These existing checks must pass:
 
-- install (step name: Install dependencies)
-- lint (step name: Lint)
-- typecheck (step name: Typecheck)
-- test (step name: Test)
-- build (step name: Build)
+- install
+- typecheck
+- build
+- lint
+- test
 
 A green check means those automated steps passed. It is not human approval. It is not Production proof.
 
@@ -74,7 +74,7 @@ A green check means those automated steps passed. It is not human approval. It i
 | More like this reuses the existing search | src/components/saved/MoreLikeThis.tsx | yes |
 | Shortlist is private to the signed-in investor | supabase/migrations/20260415000000_saved_properties.sql and src/server/saved-properties.ts | yes |
 | Rehearsal did not prove that privacy and did not complete save or More like this | docs/saved-properties/demo-rehearsal.md | yes |
-| Required checks are install, typecheck, build, lint, and test under job ci / Quality checks | .github/workflows/pr-ci.yml | yes |
+| Required checks are install, typecheck, build, lint, and test under job quality | .github/workflows/pr-ci.yml | yes |
 | This proposal is not opened, not merged, and not verified on Production | docs/saved-properties/delivery-plan.md | yes |
 
 ## Out of scope
