@@ -1,9 +1,7 @@
 # Production deploy check — merge reached the existing Hobby project
 
 Date: 2026-12-07
-Checked after the merge to main: no
-
-The merge record says Saved Properties was not merged. This note cannot say that merge is the Production deployment. The lines below are the stable site as it is today, and the missing merge commit.
+Checked after the merge to main: yes
 
 ## Files I read
 
@@ -28,20 +26,20 @@ The merge record says Saved Properties was not merged. This note cannot say that
 
 ## URLs I did not accept
 
-- Preview or git-hash URL I saw (or "none shown"): none shown
+- Preview or git-hash URL I saw (or "none shown"): https://prei-share-org-repo-rdfpl310a-alexis-terrys-projects.vercel.app
 - Accepted a Preview URL as proof: no
 - Accepted a git-hash deployment URL as proof: no
 - Why: only the stable Production URL is the sponsor's site.
 
 ## Deployment from the merge
 
-- Merge commit from docs/saved-properties/merge-record.md: not merged
-- Production deployment id or name: not observed. I did not open the Deployments list, and there is no merge commit to select.
-- Deployment git commit: not observed
-- Merge commit and deployment commit match: no
-- Deployment target: not observed. The setup note says this project publishes Production from main. I did not see a deployment of a merge commit.
-- Source branch: not observed on a deployment. The setup note says Production deploys from main.
-- This deployment is a Preview deployment: no. I did not check a Preview deployment, and I did not treat one as proof.
+- Merge commit from docs/saved-properties/merge-record.md: 1383e0fa21dd343b9d86c2777b92899dc4526836
+- Production deployment id or name: 67HvkqmHkpQHiio9KVVKfePH6G94
+- Deployment git commit: 1383e0fa21dd343b9d86c2777b92899dc4526836
+- Merge commit and deployment commit match: yes
+- Deployment target: Production
+- Source branch: main
+- This deployment is a Preview deployment: no
 
 ## Live check
 
@@ -54,8 +52,6 @@ The merge record says Saved Properties was not merged. This note cannot say that
 - If no 404 happened: not applicable. First check was HTTP 200 and the app rendered. I did not create a new project and did not set outputDirectory to dist.
 - A build log that says Ready does not override a live 404: acknowledged
 
-The HTTP 200 is the existing site on that stable URL. It is not proof that the Saved Properties merge commit was published, because that commit does not exist.
-
 ## Secrets
 
 - This file has no API keys, service-role keys, tokens, cookies, or .env values.
@@ -64,4 +60,4 @@ The HTTP 200 is the existing site on that stable URL. It is not proof that the S
 
 - Environment-variable names are not checked in this note.
 - Saved Properties behavior on /saved is not checked in this note.
-- This note does not show that a Saved Properties merge commit is the Production deployment. docs/saved-properties/merge-record.md records both gates passed: no, I clicked Merge: no, and merge commit id: not merged.
+- This note only shows that the merge commit is the Production deployment on the existing Hobby project and that the stable URL returns HTTP 200 and renders the app.

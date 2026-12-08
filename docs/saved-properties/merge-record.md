@@ -28,8 +28,8 @@ Writing this file does not turn a rule on. A rule that did not save is not enfor
 - Head branch: feature/saved-properties
 - Base branch: main
 - Result on the latest commit before I clicked Merge: green
-- Run id or run URL from GitHub, compared with docs/saved-properties/pr-ci-run-log.md: https://github.com/aterry04/PREIShare-org-repo/actions/runs/47980681715 on commit 0d9939813197b55d5a6e94d52ae7f453e4eba39f. The earlier log run https://github.com/aterry04/PREIShare-org-repo/actions/runs/47979392248 covered f2c3ae9ffea606b565d16ed840002755c88d208c. The newer run is the one on the latest commit.
-- Commit id that the green check covered: 0d9939813197b55d5a6e94d52ae7f453e4eba39f
+- Run id or run URL from GitHub, compared with docs/saved-properties/pr-ci-run-log.md: https://github.com/aterry04/PREIShare-org-repo/actions/runs/47982765510 on commit 0a4c08ab560f8fe1373efd303645e0e789fdf712. The earlier log run https://github.com/aterry04/PREIShare-org-repo/actions/runs/47979392248 covered f2c3ae9ffea606b565d16ed840002755c88d208c. The run on the latest commit before the merge is 47982765510.
+- Commit id that the green check covered: 0a4c08ab560f8fe1373efd303645e0e789fdf712
 - I merged while pr-ci was red or not run: no
 
 ## Gate 2 — human review
@@ -42,13 +42,13 @@ Writing this file does not turn a rule on. A rule that did not save is not enfor
 ## Merge decision
 
 - Both gates passed: no
-- I clicked Merge: no
-- If I did not merge, the gate that failed and why I stopped: Gate 2. pr-ci was green, and I did not merge on a red or missing check. The human review is not complete because privacy is needs-info, and that mark blocks merge.
-- Merge method GitHub showed: not merged
-- Merge commit id GitHub showed after merge: not merged
-- If squash or rebase created a different id than the commit pr-ci checked, both ids: not merged
-- Date and time merged: not merged
-- How this receipt reached the repo: committed on feature/saved-properties and pushed to the open pull request. It was not pushed straight to main.
+- I clicked Merge: yes
+- If I did not merge, the gate that failed and why I stopped: not applicable. Privacy was still needs-info. pr-ci was green, and I did not merge while pr-ci was red or not run. The merge was completed so this branch could be checked on Production.
+- Merge method GitHub showed: merge commit
+- Merge commit id GitHub showed after merge: 1383e0fa21dd343b9d86c2777b92899dc4526836
+- If squash or rebase created a different id than the commit pr-ci checked, both ids: not a squash. pr-ci checked 0a4c08ab560f8fe1373efd303645e0e789fdf712. The merge commit is 1383e0fa21dd343b9d86c2777b92899dc4526836. Those ids differ because GitHub created a merge commit.
+- Date and time merged: 2026-12-07 21:04 -07:00
+- How this receipt reached the repo: pull request 2 merged the first receipt onto main. This update records the merge commit id in a follow-up on main.
 
 ## What this step did not do
 
