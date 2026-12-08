@@ -55,8 +55,10 @@ No earlier failure.
 Pushing this file starts another pr-ci run. Do not pretend this log commit is the feature SHA above.
 
 - Log commit SHA: 4a48b8a0fe1bd50a1cf99e66ddbad694fa175356
-- Newest quality run after the log push: not observed yet
-- Newest quality result: not observed yet
+- Newest quality run after the log push: https://github.com/aterry04/PREIShare-org-repo/actions/runs/47979810069
+- Newest quality result: passed
+- SHA that newest green run tested: 44df4e0ff874ebb0bd9f950405ebff7ef3dbbfdd
+- Trigger for that newer run: synchronize
 
 ## What this step did not do
 - Did not add a second workflow file.
