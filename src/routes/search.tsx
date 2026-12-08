@@ -1,20 +1,14 @@
 import { createFileRoute } from '@tanstack/react-router'
 import { useState, type FormEvent } from 'react'
+import { SearchResults, type SearchHit } from '../components/search/SearchResults'
 
 export const Route = createFileRoute('/search')({
   component: PropertySearchPage,
 })
 
-type SearchResult = {
-  id: string
-  title: string
-  description: string
-  similarity: number
-}
-
 function PropertySearchPage() {
   const [query, setQuery] = useState('')
-  const [results, setResults] = useState<SearchResult[]>([])
+  const [results, setResults] = useState<SearchHit[]>([])
   const [status, setStatus] = useState<'idle' | 'loading' | 'error' | 'done'>('idle')
   const [errorMessage, setErrorMessage] = useState('')
 
@@ -39,7 +33,7 @@ function PropertySearchPage() {
       })
       const data = (await response.json()) as {
         error?: string
-        results?: SearchResult[]
+        results?: SearchHit[]
       }
       if (!response.ok) {
         throw new Error(data.error || 'Search failed')
@@ -96,21 +90,7 @@ function PropertySearchPage() {
           </p>
         ) : null}
 
-        <ul className="mt-6 flex list-none flex-col gap-4 p-0">
-          {results.map((result) => (
-            <li key={result.id} className="border-t border-[var(--line)] pt-4">
-              <strong className="text-[var(--sea-ink)]">{result.title}</strong>
-              <p className="my-1 text-sm text-[var(--sea-ink-soft)]">
-                {result.description.slice(0, 160)}
-                {result.description.length > 160 ? '…' : ''}
-              </p>
-              <p className="m-0 text-sm text-[var(--sea-ink)]">
-                Similarity:{' '}
-                {typeof result.similarity === 'number' ? result.similarity.toFixed(3) : '—'}
-              </p>
-            </li>
-          ))}
-        </ul>
+        <SearchResults results={results} />
       </section>
     </main>
   )
