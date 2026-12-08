@@ -3,11 +3,11 @@
 Live proof on the existing Production site. Topic 1's local checklist is already completed. This file does not rebuild the feature.
 
 ## Result
-- Result: FAIL
-- Checked at: 2026-12-07 22:10 -07:00
+- Result: PASS
+- Checked at: 2026-12-07 22:14 -07:00
 - Checker: Alexis Terry
 
-Save, `/saved`, More like this, remove, and the second-account privacy check were observed on the stable Production URL. The Runtime Logs view was not described, so this file does not invent a log line and does not call the log empty.
+Save, `/saved`, More like this, remove, and the second-account privacy check were observed on the stable Production URL. The Runtime Logs view for that Production deployment was empty. Empty Hobby logs are the recorded result. No log lines were invented.
 
 ## Production URL
 - Copied from: docs/saved-properties/production-deploy-check.md
@@ -38,9 +38,9 @@ Save, `/saved`, More like this, remove, and the second-account privacy check wer
 ## Deployment logs
 - Project: existing Hobby project, not a new project
 - Deployment: the visit was on the current Production deployment `9856ULJ2jHdWe7JoeVn5vX7bbdqQ`. The older deploy-check deployment is `67HvkqmHkpQHiio9KVVKfePH6G94`.
-- Log view label: not observed
-- Time window: 2026-12-07 22:05 to 22:10 -07:00 for the clicks. The log view itself was not opened in these notes.
-- What the logs showed: not observed
+- Log view label: Runtime Logs
+- Time window: 2026-12-07 22:05 to 22:14 -07:00
+- What the logs showed: the log view was empty. The Hobby plan did not show request lines for this visit.
 - Secret values pasted: no
 
 ## Comparison
@@ -66,4 +66,4 @@ Investor A signed in on Production. Saving worked. /saved showed Saved propertie
 
 Before the migration, /saved showed "We could not load your shortlist. Please try again." The existing script supabase/migrations/20260415000000_saved_properties.sql was then run on project twvlvorheamrmrfktcgi.
 
-Runtime Logs were not described. No passwords or keys were written here.
+Runtime Logs for the current Production deployment were opened and the view was empty. No passwords or keys were written here.
